@@ -1,0 +1,6 @@
+{
+  "formato": "kura-versioni-1",
+  "chiave": "kura-rilasci-1",
+  "contenuto": "{\"numero\":1,\"emesso\":\"2026-12-27T19:17:05.449075Z\",\"versioni\":[{\"versione\":\"0.11.0\",\"novita\":{\"it\":[\"Backup su Dropbox, direttamente dal telefono e dal PC.\",\"Kura avvisa quando c'è una versione nuova e si aggiorna quando lo chiedi tu.\"],\"en\":[\"Backups on Dropbox, directly from the phone and the PC.\",\"Kura tells you when there is a new version and updates when you ask.\"]},\"file\":{\"android\":{\"nome\":\"Kura-0.11.0.apk\",\"dimensione\":23447045,\"impronta\":\"45e43a46d074f687b870232fd4d2b726a96255bb5f48f0404eb69e00c295544c\"},\"windows\":{\"nome\":\"Kura-0.11.0-setup.exe\",\"dimensione\":14307828,\"impronta\":\"04a1ca9f2d1f91824af3190ab0c0c09a8e79f080e831b3705d0a77ae1ac5e37c\"}}}]}",
+  "firma": "tjQk2c3yON51SyMHBBMNAPdl1k/sd7g0AAgU0OmY/Rt9hcvZppNJ/c7E1XD00BhPtWQbr8gSYsLdQxDYjl/HCg=="
+}
