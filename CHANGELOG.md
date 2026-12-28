@@ -1,5 +1,13 @@
 # Novità di Kura
 
+## 0.11.3
+
+- Per ogni medicinale scegli in quali giorni prenderlo: un giorno sì e uno no, ogni tot giorni, certi giorni della settimana o a cicli, per esempio 5 giorni ogni 28.
+- Sul PC segni una medicina come presa o posticipi la notifica senza aprire Kura.
+- Sul telefono le notifiche posticipate sono più puntuali. Nelle impostazioni tocca «Togli Kura dal risparmio energetico».
+- Il pulsante «Presa» c'è anche nelle notifiche senza nome, se riguardano una sola persona.
+- Sul PC la finestra si riapre con la dimensione e nel posto in cui l'hai lasciata.
+
 ## 0.11.2
 
 - Le notifiche si posticipano con un tocco, per esempio di 10 minuti o di un'ora: i tempi li scegli tu.
