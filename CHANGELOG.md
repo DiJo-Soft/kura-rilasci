@@ -1,5 +1,13 @@
 # Novità di Kura
 
+## 0.12.0
+
+- Gli stessi libretti su telefono e PC: nelle impostazioni apri «Sincronizza i tuoi dispositivi» e collega Dropbox su ognuno.
+- I dati arrivano subito su tutti i dispositivi. L'originale di un documento si scarica solo quando lo apri.
+- Se modifichi la stessa cosa in modo diverso su due dispositivi, Kura tiene entrambe le versioni e scegli tu.
+- Il backup è un solo file ZIP con dati e documenti: tocchi «Scarica backup» e scegli nome e posto.
+- Non ci sono più i backup giornalieri, su cartelle di rete e su cloud. Quelli già fatti restano dove sono e si possono ancora ripristinare.
+
 ## 0.11.3
 
 - Per ogni medicinale scegli in quali giorni prenderlo: un giorno sì e uno no, ogni tot giorni, certi giorni della settimana o a cicli, per esempio 5 giorni ogni 28.

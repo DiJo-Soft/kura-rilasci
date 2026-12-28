@@ -1,7 +1,7 @@
 # Kura: versioni da scaricare
 
 **Kura** è il libretto sanitario personale e della famiglia di DiJo-Soft. I dati restano cifrati sui dispositivi di chi la
-usa, senza server. Il codice non è pubblico.
+usa. Se vuole, li sincronizza tra i suoi dispositivi, sempre cifrati, con il proprio Dropbox. Il codice non è pubblico.
 
 Nelle [release](https://github.com/DiJo-Soft/kura-rilasci/releases) ci sono, per ogni versione:
 
