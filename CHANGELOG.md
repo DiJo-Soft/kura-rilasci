@@ -1,5 +1,14 @@
 # Novità di Kura
 
+## 0.13.0
+
+- Nuova sezione Salute: gruppo sanguigno, allergie, patologie, vaccini, medico curante e contatti di emergenza.
+- Scheda di emergenza per chi ti soccorre. È spenta all'inizio: se la accendi si apre con il pulsante SOS, senza password.
+- Scegli tu quali patologie mostrare nella scheda e puoi nascondere un medicinale.
+- La scheda si può stampare per il portafoglio.
+- I richiami dei vaccini compaiono in Oggi e, se vuoi, arrivano come notifica.
+- Se usi la sincronizzazione, aggiorna Kura su tutti i dispositivi.
+
 ## 0.12.0
 
 - Gli stessi libretti su telefono e PC: nelle impostazioni apri «Sincronizza i tuoi dispositivi» e collega Dropbox su ognuno.
