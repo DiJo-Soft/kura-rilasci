@@ -1,0 +1,6 @@
+{
+  "formato": "kura-prove-1",
+  "chiave": "kura-rilasci-1",
+  "contenuto": "{\"numero\":1,\"emesso\":\"2026-12-28T21:10:51.158324Z\",\"versioni\":[{\"versione\":\"0.13.1\",\"prova\":1,\"novita\":{\"it\":[\"Questo dispositivo riceve anche le versioni di prova, prima che escano per tutti.\"],\"en\":[\"This device also gets test versions before they are released to everyone.\"]},\"file\":{\"android\":{\"nome\":\"Kura-0.13.1-prova-1.apk\",\"dimensione\":25186934,\"impronta\":\"a111c62e98d0bffbb95b3907251af52ebd95fd5c2cdc8111ccd397a70c0d6927\"},\"windows\":{\"nome\":\"Kura-0.13.1-prova-1-setup.exe\",\"dimensione\":14706057,\"impronta\":\"10e6840f2414bbdc4ab905b4c148862613d337b91ca19b548cc78794f73a3e2a\"}}}]}",
+  "firma": "l9H9LvaT6WYLrdPlouuiVUt1GJ/8Mc/CLA7MFniKBLzLFDv/0CgCRgbOvsH3RLqFpSWcWK9GRpiE3HHDfotQDQ=="
+}
