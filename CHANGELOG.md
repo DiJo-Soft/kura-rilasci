@@ -1,5 +1,11 @@
 # Novità di Kura
 
+## 0.14.0
+
+- Da un esame con i valori puoi preparare una domanda per l'AI: Kura scrive il testo, tu lo controlli e lo copi dove vuoi.
+- Nel testo Kura non mette nomi, data di nascita, medico o struttura. Terapia e patologie ci sono solo se le aggiungi tu.
+- In alto l'icona delle impostazioni è l'ultima a destra; quella dell'aiuto è alla sua sinistra.
+
 ## 0.13.0
 
 - Nuova sezione Salute: gruppo sanguigno, allergie, patologie, vaccini, medico curante e contatti di emergenza.
