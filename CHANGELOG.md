@@ -1,5 +1,13 @@
 # Novità di Kura
 
+## 0.15.0
+
+- Nella sincronizzazione vedi i dispositivi collegati, con versione e ultima sincronizzazione. A quello che stai usando puoi dare un nome.
+- Con «Scollega» un dispositivo perso o venduto cancella da solo libretti, documenti e chiavi appena Kura si apre lì con la rete.
+- Cambiando la password o scollegando un dispositivo cambia anche la chiave dei dati: salvi un nuovo foglio di recupero e sugli altri dispositivi scrivi la password una volta.
+- Prima di cambiare la password o scollegare, aggiorna Kura su tutti i tuoi dispositivi.
+- Nelle impostazioni trovi i contatti di DiJo-Soft, il sito e l'informativa sulla privacy.
+
 ## 0.14.0
 
 - Da un esame con i valori puoi preparare una domanda per l'AI: Kura scrive il testo, tu lo controlli e lo copi dove vuoi.
