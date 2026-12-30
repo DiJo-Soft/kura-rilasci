@@ -14,3 +14,11 @@ e il file corrisponde.
 Kura è in prova. Raccoglie e ordina i dati, non li interpreta: per la salute ci si rivolge al medico.
 
 Le novità sono in [CHANGELOG.md](CHANGELOG.md).
+
+## Sito e contatti
+
+- Sito: [dijo-soft.it](https://dijo-soft.it/), con l'[informativa sulla privacy di Kura](https://dijo-soft.it/kura/privacy.html).
+- Problemi e richieste: [assistenza@dijo-soft.it](mailto:assistenza@dijo-soft.it).
+- Informazioni: [info@dijo-soft.it](mailto:info@dijo-soft.it).
+
+Non scrivere dati sanitari, password o codici, né per email né nelle segnalazioni, che sono pubbliche.
