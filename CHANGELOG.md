@@ -1,5 +1,10 @@
 # Novità di Kura
 
+## 0.16.0
+
+- Con «Cancella tutto e ricomincia», nelle impostazioni, togli tutti i libretti, anche il tuo, e riparti da zero.
+- Se usi la sincronizzazione scegli se cancellare solo su un dispositivo o ovunque, Dropbox compreso. I backup che hai salvato non si toccano.
+
 ## 0.15.0
 
 - Nella sincronizzazione vedi i dispositivi collegati, con versione e ultima sincronizzazione. A quello che stai usando puoi dare un nome.
