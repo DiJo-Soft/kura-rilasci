@@ -1,5 +1,24 @@
 # Novità di Kura
 
+## 0.17.0
+
+- Kura legge i valori anche dai PDF con solo testo, dalle scansioni e dalle foto: apri il documento e tocca «Leggi il documento». Tutto resta sul dispositivo.
+- Da un'immagine può sbagliare una cifra: controlli tu ogni valore prima di salvarlo, e quelli meno sicuri sono in rosso.
+- Da un'ecografia, una radiografia o una visita propone che esame è, la data, dove è stato fatto e il testo del referto, senza intestazioni e firme.
+- Date e ore si scrivono a mano, anche in breve come 1/2/26 o 1/2. Il calendario si apre dall'icona accanto, sulla data già scritta.
+- Medicinali un giorno sì e uno no: se salti o dimentichi una dose, il ciclo può ripartire dal giorno dopo. Si accende modificando il medicinale.
+- «Prepara una domanda per l'AI» c'è anche per visite e referti senza valori.
+- Con la sincronizzazione accesa, la nuvola in alto mostra se è riuscita e al tocco la fa partire subito.
+- Il documento e il suo esame hanno una data sola, quella del referto: se leggendo è diversa, Kura te lo dice e la cambia. Un documento già letto si può rileggere.
+- A una visita o a un esame prenotato puoi aggiungere altri avvisi, anche mesi prima, e scrivere che cosa ricordare: per esempio una preparazione da iniziare 8 giorni prima.
+- Le foto dei referti si leggono meglio, anche se il foglio è storto o non è ben piano.
+- L'elenco dei dispositivi collegati si aggiorna da solo mentre lo guardi.
+- Eliminando un documento puoi scegliere di eliminare anche la sua visita o il suo esame.
+- Nuova sezione Cartelle: metti insieme visite, esami, documenti e medicinali dello stesso problema, e archivia la cartella quando è chiuso. Prende il posto del collegamento tra documento e visita: quelli già fatti restano.
+- Di un medicinale puoi scrivere chi l'ha prescritto e perché. Se è il medico curante scritto in Salute, basta una spunta.
+- Le impostazioni si aprono dai tre puntini in alto a destra, una pagina per ogni argomento. Avvisi e notifiche stanno insieme.
+- Quando torni a un elenco, la voce che avevi aperto resta evidenziata.
+
 ## 0.16.0
 
 - Con «Cancella tutto e ricomincia», nelle impostazioni, togli tutti i libretti, anche il tuo, e riparti da zero.
